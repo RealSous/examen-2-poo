@@ -1,0 +1,24 @@
+meta {
+  name: Actualizar empleado
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{url}}/api/empleados/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nombre": "Juan Carlos",
+    "apellido": "Perez Lopez",
+    "documento": "0801200012345",
+    "fechaContratacion": "2025-01-15",
+    "departamento": "Ventas",
+    "puestoTrabajo": "Gerente de ventas",
+    "salarioBase": 20000.00,
+    "activo": true
+  }
+}

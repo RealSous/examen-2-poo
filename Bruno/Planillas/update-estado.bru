@@ -1,0 +1,17 @@
+meta {
+  name: Actualizar estado de planilla
+  type: http
+  seq: 7
+}
+
+put {
+  url: {{url}}/api/planillas/1/estado
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "estado": "Pagada"
+  }
+}

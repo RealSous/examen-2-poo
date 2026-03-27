@@ -1,0 +1,25 @@
+meta {
+  name: Actualizar detalle
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{url}}/api/detallesplanilla/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "planillaId": 1,
+    "empleadoId": 1,
+    "salarioBase": 15000.00,
+    "horasExtra": 15.00,
+    "montoHorasExtra": 2250.00,
+    "bonificaciones": 500.00,
+    "deducciones": 300.00,
+    "salarioNeto": 17450.00,
+    "comentarios": "Corrección de horas extra"
+  }
+}

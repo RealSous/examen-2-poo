@@ -1,0 +1,25 @@
+meta {
+  name: Crear detalle
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{url}}/api/detallesplanilla
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "planillaId": 1,
+    "empleadoId": 1,
+    "salarioBase": 15000.00,
+    "horasExtra": 10.00,
+    "montoHorasExtra": 1500.00,
+    "bonificaciones": 500.00,
+    "deducciones": 300.00,
+    "salarioNeto": 16700.00,
+    "comentarios": "Pago regular más horas extra"
+  }
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Actualizar planilla
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{url}}/api/planillas/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "periodo": "Marzo 2026",
+    "fechaCreacion": "2026-03-26",
+    "fechaPago": "2026-04-02",
+    "estado": "Pendiente"
+  }
+}

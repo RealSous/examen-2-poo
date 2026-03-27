@@ -1,0 +1,20 @@
+meta {
+  name: Crear planilla
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{url}}/api/planillas
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "periodo": "Abril 2025",
+    "fechaCreacion": "2025-04-15",
+    "fechaPago": "2025-04-30",
+    "estado": "Pendiente"
+  }
+}
